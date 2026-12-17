@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>Pedro Silva | Design, comunicação visual e audiovisual</title>
+<meta name="claude:search" content="Portfólio de uma marca pessoal de design, comunicação visual e produção audiovisual. Mostra serviços, projetos filtráveis por área, processo de trabalho, sobre e formulário de contacto. Visual em laranja e carvão, com tipografia larga. Semelhante a um site de designer freelancer ou estúdio criativo.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="LogoPS.png" type="image/x-icon">
+</head>
+<body>
+<div id="intro" aria-hidden="true"><div class="il"></div><div class="isl">Criar, comunicar e inspirar!</div><div class="ib"></div><span class="is">Clique para saltar</span></div>
+<header>
+ <div id="pg"></div>
+ <div class="wrap nav">
+  <a class="logo" href="#inicio" aria-label="Pedro Silva, início"><span class="lg" role="img" aria-label="Pedro Silva"></span></a>
+  <nav aria-label="Principal"><ul>
+   <li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#processo">Processo</a></li><li><a href="#contacto">Contacto</a></li>
+  </ul></nav>
+  <div style="display:flex;gap:10px;align-items:center">
+   <button class="tg" id="tg" aria-label="Alternar tema claro e escuro">◐</button>
+   <a class="btn" href="#contacto" style="padding:10px 20px;font-size:15px">Pedir orçamento</a>
+  </div>
+ </div>
+</header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap hero-grid">
+ <div>
+  <h1>Ideias que se veem, ouvem e lembram.</h1>
+  <p class="lead">Sou o Pedro Silva. Crio identidades gráficas, conteúdos digitais e vídeo que dão a cada marca uma imagem coerente e fácil de reconhecer.</p>
+  <div class="cta"><a class="btn" href="#projetos">Ver projetos</a><a class="btn ghost" href="#contacto">Falar comigo</a></div>
+ </div>
+ <div class="frame" role="img" aria-label="Moldura de câmara com o logótipo Pedro Silva">
+  <div class="tc"><i></i><span id="tcv">00:00:24</span></div>
+  <div class="big"></div>
+  <div class="cap">Criar, comunicar e inspirar!</div>
+ </div>
+</div></section>
+
+<div class="slogan" role="img" aria-label="Criar, comunicar e inspirar!"><div class="track" aria-hidden="true"><div class="grp"><span>Criar, comunicar e inspirar!</span><span>Criar, comunicar e inspirar!</span></div></div></div>
+
+<section id="servicos"><div class="wrap">
+ <h2>O que posso fazer pela tua marca</h2>
+ <p class="lead">Quatro áreas que trabalham em conjunto, para que tudo o que a tua marca mostra pareça feito pela mesma mão.</p>
+ <div class="svc">
+  <article><h3>Identidade gráfica</h3><p>Logótipo, paleta, tipografia e regras de uso, reunidos num manual simples de aplicar.</p><ul><li>Logótipos e monogramas</li><li>Manual de marca</li><li>Papelaria</li></ul></article>
+  <article><h3>Conteúdos digitais</h3><p>Imagens e layouts pensados para o ecrã, com a mesma linguagem em todas as plataformas.</p><ul><li>Redes sociais</li><li>Banners e anúncios</li><li>Apresentações</li></ul></article>
+  <article><h3>Materiais de comunicação</h3><p>Peças impressas e digitais que explicam bem e ficam na memória.</p><ul><li>Cartazes e flyers</li><li>Brochuras e catálogos</li><li>Embalagens</li></ul></article>
+  <article><h3>Vídeo</h3><p>Do guião à montagem final, vídeos curtos e claros para contar o que importa.</p><ul><li>Vídeos institucionais</li><li>Reels e conteúdos curtos</li><li>Motion graphics</li></ul></article>
+ </div>
+</div></section>
+
+<section id="projetos" class="dark"><div class="wrap">
+ <h2>Projetos selecionados</h2>
+ <p class="lead">Uma amostra do trabalho em cada área. Os projetos aqui apresentados são fictícios e fazem parte de um trabalho escolar.</p>
+ <div class="filters" role="group" aria-label="Filtrar projetos">
+  <button aria-pressed="true" data-f="todos">Todos</button><button aria-pressed="false" data-f="identidade">Identidade</button><button aria-pressed="false" data-f="digital">Digital</button><button aria-pressed="false" data-f="video">Vídeo</button>
+ </div>
+ <div class="grid" id="grid">
+  <a class="proj" href="#contacto" data-c="identidade" data-img="Casa Alva.png"><div class="thumb t1"><span>Casa Alva</span></div><div class="meta"><b>Identidade para uma padaria artesanal</b><em>Identidade</em></div></a>
+  <a class="proj" href="#contacto" data-c="video" data-video="edição.mov"><div class="thumb t4"><span>Edição Strava</span></div><div class="meta"><b>Vídeo editado para um atleta a mostrar o seu pace</b><em>Vídeo</em></div></a>
+  <a class="proj" href="#contacto" data-c="digital" data-img="BannerFace.png"><div class="thumb t2"><span>25 de Abril</span></div><div class="meta"><b>Exposição Intinerante sobre o 25 de Abril na região de Leira </b><em>Digital</em></div></a>
+  <a class="proj" href="#contacto" data-c="identidade" data-img="mare.png"><div class="thumb t5"><span>Maré</span></div><div class="meta"><b>Rebranding de um café à beira-mar</b><em>Identidade</em></div></a>
+  <a class="proj" href="#contacto" data-c="digital" data-img="NEOAD AGENCY.png"><div class="thumb t6"><span>NEOAD AGENCY</span></div><div class="meta"><b>Apresentação e kit digital de uma empresa nacional por nome de NEOAD AGENCY</b><em>Digital</em></div></a>
+ </div>
+</div></section>
+
+<section id="sobre"><div class="wrap about">
+ <div>
+  <h2>Design com intenção, do primeiro esboço ao ficheiro final</h2>
+  <div class="tools"><span>Illustrator</span><span>Photoshop</span><span>Premiere Pro</span><span>After Effects</span></div>
+ </div>
+ <div>
+  <p>Pedro Silva é uma marca pessoal dedicada a projetos de design, comunicação visual e produção audiovisual. Trabalho para transformar ideias em soluções visuais coerentes, funcionais e adequadas a cada contexto.</p>
+  <p>Cada projeto começa por ouvir: quem és, a quem falas e onde a tua imagem vai aparecer. Só depois desenho ou filmo, sempre com um sistema que mantém tudo consistente.</p>
+  <div class="stats">
+   <div><b>40+</b><span>projetos concluídos</span></div>
+   <div><b>4</b><span>áreas de atuação</span></div>
+   <div><b>25</b><span>marcas acompanhadas</span></div>
+   <div><b>100%</b><span>ficheiros prontos a usar</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="processo" style="background:var(--card)"><div class="wrap">
+ <h2>Como trabalhamos juntos</h2>
+ <ol class="steps">
+  <li><h3>Conversa</h3><p>Percebo os objetivos, o público e o prazo do projeto.</p></li>
+  <li><h3>Conceito</h3><p>Apresento direções visuais para escolheres a que melhor te representa.</p></li>
+  <li><h3>Criação</h3><p>Desenvolvo ou filmo, com pontos de revisão pelo caminho.</p></li>
+  <li><h3>Entrega</h3><p>Recebes todos os ficheiros nos formatos certos, com instruções de uso.</p></li>
+ </ol>
+</div></section>
+
+<section><div class="wrap">
+ <h2>O que dizem os clientes</h2>
+ <p class="lead">Testemunhos fictícios, criados para este projeto escolar.</p>
+ <div class="q">
+  <blockquote><p>O Pedro percebeu a nossa marca logo à primeira conversa. A nova imagem ficou exatamente com o espírito da padaria.</p><footer><b>Marta Alves</b>, Casa Alva</footer></blockquote>
+  <blockquote><p>O vídeo do festival superou as expectativas e foi entregue antes do prazo. Voltaremos a trabalhar juntos.</p><footer><b>João Ramos</b>, Festival Ritmo</footer></blockquote>
+  <blockquote><p>Profissional, organizado e muito atento ao detalhe. Os ficheiros chegaram todos prontos a usar.</p><footer><b>Inês Costa</b>, Loja Norte</footer></blockquote>
+ </div>
+</div></section>
+
+<section id="contacto" class="dark"><div class="wrap contact">
+ <div>
+  <h2>Vamos criar algo juntos?</h2>
+  <p class="lead">Conta-me sobre o teu projeto. Respondo em até dois dias úteis.</p>
+  <div class="info"><span><b>Email</b><br>geral@ps.pt</span><span><b>Telefone</b><br>+351 912 345 678</span><span><b>Rede Social</b><br><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Pedro Silva (abre num novo separador)">Instagram</a></span></div>
+ </div>
+ <form id="f" novalidate>
+  <label>Nome<input name="n" required autocomplete="name"></label>
+  <label>Email<input name="e" type="email" required autocomplete="email"></label>
+  <label>Tipo de projeto<select name="t"><option>Identidade gráfica</option><option>Conteúdos digitais</option><option>Materiais de comunicação</option><option>Vídeo</option><option>Outro</option></select></label>
+  <label>Mensagem<textarea name="m" required></textarea></label>
+  <button class="btn" type="submit">Enviar mensagem</button>
+  <div class="ok" id="ok" role="status">Mensagem enviada. Obrigado, respondo em breve.</div>
+ </form>
+</div></section>
+</main>
+
+<footer class="main"><div class="wrap"><span class="lg sm" role="img" aria-label="Pedro Silva"></span><span>© 2026 Pedro Silva. Todos os direitos reservados.</span><a href="#inicio">Voltar ao topo</a></div></footer>
+
+<dialog id="md" aria-labelledby="mt"><button class="x" id="mx" aria-label="Fechar">×</button><div class="thumb" id="mth"></div><div class="mb"><p class="mc" id="mc"></p><h3 id="mt"></h3><p id="mp"></p><ul id="ml"></ul><a class="btn" href="#contacto" id="mgo">Quero um projeto assim</a></div></dialog>
+
+<script src="script.js"> </script>
+</body>
+</html>
